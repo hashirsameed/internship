@@ -83,7 +83,7 @@ These insights help mentors focus on what drives intern performance.
 
 ## 👨‍💻 Author
 
-**MadadAllah Bhatti**  
+**Hashir sameed**  
 _Data Analyst Intern @ [Internee.pk](https://www.internee.pk/)_  
 🔗 [LinkedIn](https://www.linkedin.com/in/your-link)  
 💻 [GitHub](https://github.com/your-github)
